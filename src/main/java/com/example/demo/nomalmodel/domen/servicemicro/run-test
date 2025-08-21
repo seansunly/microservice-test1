@@ -1,0 +1,8 @@
+# Run Eureka Server
+.\gradlew bootRun --args='--spring.config.name=application'
+
+# Run Service A
+.\gradlew bootRun --args='--spring.config.name=application-servicea'
+
+# Run Service B
+.\gradlew bootRun --args='--spring.config.name=application-serviceb'

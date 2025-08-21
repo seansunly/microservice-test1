@@ -1,0 +1,16 @@
+version: "3.9"
+volumes:
+  vol-ecm10:
+services:
+  emcM10-postgres:
+    image: "postgres:16.3-alpine3.20"
+    container_name: "microserivce1"
+    ports:
+      - "8888:5432"
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: sunly123
+      POSTGRES_USER: sunly
+      POSTGRES_DB: db_sunly
+    volumes:
+      - "vol-ecm10:/var/lib/postgresql/data"

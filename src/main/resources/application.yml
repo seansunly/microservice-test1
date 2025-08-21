@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: eureka-server   # The name of this service in Spring Cloud
+server:
+  port: 8761              # Eureka Server will run on port 8761
+eureka:
+  client:
+    register-with-eureka: false   # Don’t try to register itself (it’s the server!)
+    fetch-registry: false         # Don’t fetch registry from other servers
+logging:
+  level:
+    com.netflix.eureka: OFF       # Turn off noisy Eureka logs
+    com.netflix.discovery: OFF    # Turn off noisy Discovery logs
